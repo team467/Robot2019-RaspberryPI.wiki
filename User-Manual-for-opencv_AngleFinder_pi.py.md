@@ -10,7 +10,8 @@
 1. cd /lib/systemd/system/
 1. sudo nano opencv_AngleFinder_pi.service
 1. once you are in nano, copy and paste this:
-`[Unit]
+
+[Unit]
 Description=AngleFinder
 
 After=multi-user.target
@@ -22,10 +23,10 @@ Restart=on-abort
  
 [Install]
 WantedBy=multi-user.target
-`
+
 1. Then type these commands into the terminal:
-sudo chmod 644 /lib/systemd/system/hello.service
-chmod +x /home/pi/hello_world.py
-sudo systemctl daemon-reload
-sudo systemctl enable hello.service
-sudo systemctl start hello.service
+* sudo chmod 644 /lib/systemd/system/hello.service
+* chmod +x /home/pi/hello_world.py
+* sudo systemctl daemon-reload
+* sudo systemctl enable hello.service
+* sudo systemctl start hello.service
