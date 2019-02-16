@@ -19,14 +19,15 @@ After=multi-user.target
 [Service]
 Type=simple
 ExecStart=/usr/bin/python /home/pi/opencv_AngleFinder_pi.py
+
 Restart=on-abort
  
 [Install]
 WantedBy=multi-user.target
 
 1. Then type these commands into the terminal:
-* sudo chmod 644 /lib/systemd/system/hello.service
-* chmod +x /home/pi/hello_world.py
+* sudo chmod 644 /lib/systemd/system/opencv_AngleFinder_pi.service
+* chmod +x /home/pi/opencv_AngleFinder_pi.py
 * sudo systemctl daemon-reload
-* sudo systemctl enable hello.service
-* sudo systemctl start hello.service
+* sudo systemctl enable opencv_AngleFinder_pi.service
+* sudo systemctl start opencv_AngleFinder_pi.service
