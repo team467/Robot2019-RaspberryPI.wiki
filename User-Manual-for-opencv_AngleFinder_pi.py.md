@@ -12,17 +12,21 @@
 1. once you are in nano, copy and paste this:
 
 [Unit]
+
 Description=AngleFinder
 
 After=multi-user.target
  
 [Service]
+
 Type=simple
+
 ExecStart=/usr/bin/python /home/pi/opencv_AngleFinder_pi.py
 
 Restart=on-abort
  
 [Install]
+
 WantedBy=multi-user.target
 
 1. Then type these commands into the terminal:
