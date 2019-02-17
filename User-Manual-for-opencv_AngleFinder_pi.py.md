@@ -1,8 +1,11 @@
 ### Setting up the pi
 1. Install OpenCV on raspberry pi using `sudo apt-get install python-opencv`
 1. Make sure the `grip.py` file is in the same directory as `opencv_AngleFinder_pi.py`, otherwise the program won't work 
+1. `hatchDetector.py` is also required to be in the same directory 
 ### Things to pay attention to
-1. This program outputs 2 data items, "anlge" and "haveAngle", the name of the network table is "vision"; "angle" is a double telling the angle to turn and "haveAngle" is a boolean telling if an angle is being found(True) or not(False)
+1. This program outputs 4 data items, "anlge", "haveAngle", "FiringRange_Hatch", and "FiringRange_Cargo". 
+* The name of the network table is "vision"
+* "angle" is a double telling the angle to turn and "haveAngle" is a boolean telling if an angle is being found(True) or not(False), the other 2 variables say whether or not the robot is within firing range for the cargo and hatch
 * The network table documentation on how to gather data from network tables can be found at this link: [Network Table docs](http://wpilib.screenstepslive.com/s/currentCS/m/75361/l/843361-what-is-networktables)
 * To make this program a service follow these instructions (all of this is to be done in git bash or any other command prompt once you have used ssh to connect to the pi):
 1. `cd /lib/systemd/system/`
